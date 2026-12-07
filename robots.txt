@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://msr-br.github.io/sitemap.xml
-Sitemap: https://msr-br.github.io/sitemap.txt
+Sitemap: https://raw.githubusercontent.com/MSR-BR/MSR-BR.github.io/main/sitemap.xml
